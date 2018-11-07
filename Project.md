@@ -51,4 +51,5 @@ End Point: [http://www.omdbapi.com/?](http://www.omdbapi.com/?)
 ### Description:
 API enables users to search for and view information from IMDB. The API returns the number of pieces of movie metadata including the movie release date, MPAA rating, movie runtime, genre, director, writers, and cast.
 
-### Usage: This API will provide detailed movie information, all content, and images for various movies being offered in the system.
+### Usage: 
+This API will provide detailed movie information, all content, and images for various movies being offered in the system.
