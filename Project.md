@@ -36,3 +36,19 @@ contribute to movie ratings via reviews.
 and adds movies.
 
 ● Vendor: A user that offers showtimes for any listed movies.
+
+
+## API
+
+### OMDb
+Home Page- http://www.omdbapi.com/
+
+### Category - Entertainment
+
+### Architectural Style: REST 
+End Point: [http://www.omdbapi.com/?](http://www.omdbapi.com/?)
+
+### Description:
+API enables users to search for and view information from IMDB. The API returns the number of pieces of movie metadata including the movie release date, MPAA rating, movie runtime, genre, director, writers, and cast.
+
+### Usage: This API will provide detailed movie information, all content, and images for various movies being offered in the system.
