@@ -1,1 +1,0 @@
-This is a movie reservation system.
