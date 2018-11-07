@@ -1,40 +1,38 @@
-This application is a ticket booking system in the domain of cinema that offers show times,
-movie tickets, reviews, and recommendations based on your preferences.
-Problem Statement:
-● The process of booking tickets, given the increase in viewership of movies and the boom
-in the entertainment industry, has become quite lengthy and tedious. In the traditional
-setting, the viewer has to undergo long waiting times in queues coupled with an
-uncertainty in the availability of tickets. In addition to that, the viewer does not have complete
-awareness of the various privileges or functionalities that are available such as
-knowledge of theaters with high ratings, the proximity of theaters based on location. These
-privileges impact the experience of a user.
-Proposed Solution:
-● The system being implemented presents the user with ample information regarding
-movies, which lets the user make a more informed decision regarding booking of tickets.
-● It cuts down on time expended by the user on the booking process and eliminates
-uncertainty in availability of seats for movies shows.
-● This ensures an overall smoother process for the viewer when it comes to booking.
-● Certain functionalities that are cumbersome to represent physically at theaters such as
-movie recommendations, feedback in the form of downvotes and upvotes and a greater
-choice in payment methods are functionalities that can be easily incorporated in online
-booking systems.
-● Movie recommendations are an extended functionality that exposes users to a greater
-range of movies as per their preference. This functionality creates a positive impact on
-sales of tickets as well.
-● The recommendation system is based primarily on 2 factors:1. Past bookings
-● 2. Reviews (Down-votes, up-votes, optional written feedback)
-Domain Objects:
+This application is a ticket booking system in the domain of cinema that offers show times, movie tickets, reviews, and recommendations based on your preferences.
+
+## Problem Statement:
+
+The process of booking tickets, given the increase in viewership of movies and the boom in the entertainment industry, has become quite lengthy and tedious. In the traditional setting, the viewer has to undergo long waiting times in queues coupled with an uncertainty in the availability of tickets. In addition to that, the viewer does not have complete
+awareness of the various privileges or functionalities that are available such as knowledge of theaters with high ratings, the proximity of theaters based on location. These privileges impact the experience of a user.
+
+## Proposed Solution:
+
+The system being implemented presents the user with ample information regarding movies, which lets the user make a more informed decision regarding booking of tickets. It cuts down on time expended by the user on the booking process and eliminates uncertainty in availability of seats for movies shows. This ensures an overall smoother process for the viewer when it comes to booking. Certain functionalities that are cumbersome to represent physically at theaters such as
+movie recommendations, feedback in the form of downvotes and upvotes and a greater choice in payment methods are functionalities that can be easily incorporated in online booking systems.
+
+Movie recommendations are an extended functionality that exposes users to a greater range of movies as per their preference. This functionality creates a positive impact on sales of tickets as well.
+The recommendation system is based primarily on 2 factors:
+1. Past bookings
+2. Reviews (Down-votes, up-votes, optional written feedback)
+
+## Domain Objects:
+
 ● Movies: These include a list of movies that are available in theaters.
-● Recommendations: Based on booking history of the user and the reviews made by the user on
-various movies.
+
+● Recommendations: Based on booking history of the user and the reviews made by the user on various movies.
+
 ● PaymentInfo: The preferred payment type provided by the user.
-● Booking: All the information selected by the user for the purpose of booking up to the point
-of payment - Venue, Movie, Showtime, and seating arrangement.
-● Transaction: Status of payment and the transaction amount being charged to the user.
-Human Users:
+
+● Booking: All the information selected by the user for the purpose of booking up to the point of payment - Venue, Movie, Showtime, and seating arrangement.
+
+● Transaction: Status of payment and the transaction amount being charged to the user. 
+
+## Human Users:
+
 ● Registered User: A user that creates an account on the portal to browse, book, pay, and
 contribute to movie ratings via reviews.
 
 ● Admin: A user who has the ability to approve vendors and users, block users or vendors
 and adds movies.
+
 ● Vendor: A user that offers showtimes for any listed movies.
