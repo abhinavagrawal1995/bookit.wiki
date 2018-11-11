@@ -17,15 +17,19 @@ The recommendation system is based primarily on 2 factors:
 
 ## Domain Objects:
 
-● Movies: These include a list of movies that are available in theaters.
+● Movie: These include a list of movies that are available in theaters.
 
-● Recommendations: Based on booking history of the user and the reviews made by the user on various movies.
+● MovieRating: A rating provided by a registered user for a movie.
+
+● Vendor: A user that offers showtimes for any listed movies.
+
+● VendorRating: A rating provided by a registered user for a vendor.
 
 ● PaymentInfo: The preferred payment type provided by the user.
 
-● Booking: All the information selected by the user for the purpose of booking up to the point of payment - Venue, Movie, Showtime, and seating arrangement.
+● Booking: All the information selected by the user for the purpose of booking up to the point of payment - Venue, Show, time, and seats.
 
-● Transaction: Status of payment and the transaction amount being charged to the user. 
+● Transaction: Status of payment and the transaction amount being charged to the user for a booking. 
 
 ## Human Users:
 
@@ -35,7 +39,6 @@ contribute to movie ratings via reviews.
 ● Admin: A user who has the ability to approve vendors and users, block users or vendors
 and adds movies.
 
-● Vendor: A user that offers showtimes for any listed movies.
 
 
 ## API
