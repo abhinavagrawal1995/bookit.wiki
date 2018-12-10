@@ -1,4 +1,6 @@
-This application is a ticket booking system in the domain of cinema that offers show times, movie tickets, reviews, and recommendations based on your preferences.
+### Book IT
+
+Book It is a ticket booking application in the domain of movies that connects users with the movies showing in theatres. Users can browse the movies being anonymous and then if desired, can register as a user to book tickets for their favorite shows. Once the booking gets completed, a booking id is generated. An usher verifies the booking id in making decisions whether to make or accept a booking. Discover uses OMDB API to get the movie details.
 
 ## Problem Statement:
 
@@ -7,39 +9,25 @@ awareness of the various privileges or functionalities that are available such a
 
 ## Proposed Solution:
 
-The system being implemented presents the user with ample information regarding movies, which lets the user make a more informed decision regarding booking of tickets. It cuts down on time expended by the user on the booking process and eliminates uncertainty in availability of seats for movies shows. This ensures an overall smoother process for the viewer when it comes to booking. Certain functionalities that are cumbersome to represent physically at theaters such as
-movie recommendations, feedback in the form of downvotes and upvotes and a greater choice in payment methods are functionalities that can be easily incorporated in online booking systems.
-
-Movie recommendations are an extended functionality that exposes users to a greater range of movies as per their preference. This functionality creates a positive impact on sales of tickets as well.
-The recommendation system is based primarily on 2 factors:
-1. Past bookings
-2. Reviews (Down-votes, up-votes, optional written feedback)
+The system being implemented presents the user with ample information regarding movies, which lets the user make a more informed decision regarding booking of tickets. It cuts down on time expended by the user on the booking process and eliminates uncertainty in availability of seats for movies shows. This ensures an overall smoother process for the viewer when it comes to booking. 
 
 ## Domain Objects:
 
-● Movie: These include a list of movies that are available in theaters.
-
-● MovieRating: A rating provided by a registered user for a movie.
-
-● Vendor: A user that offers showtimes for any listed movies.
-
-● VendorRating: A rating provided by a registered user for a vendor.
-
-● PaymentInfo: The preferred payment type provided by the user.
+● Movie: These include a list of movies that are already available in theaters or expected in theatres.
 
 ● Booking: All the information selected by the user for the purpose of booking up to the point of payment - Venue, Show, time, and seats.
 
-● Transaction: Status of payment and the transaction amount being charged to the user for a booking. 
+● Show: Include the shows of a movie in a particular theatre of a vendor. 
 
 ## Human Users:
 
-● Registered User: A user that creates an account on the portal to browse, book, pay, and
-contribute to movie ratings via reviews.
+● Registered User: A user that creates an account on the portal to browse and book for various movie shows.
 
-● Admin: A user who has the ability to approve vendors and users, block users or vendors
-and adds movies.
+● Admin: A user who has the ability to add, edit or remove users and add movies.
 
+● Vendor: A user that offers showtimes for any listed movies.
 
+● Usher: A user who validates or verifies the tickets booked by the user.
 
 ## API
 
