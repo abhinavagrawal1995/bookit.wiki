@@ -5,11 +5,11 @@ Book It is a ticket booking application in the domain of movies that connects us
 ## Problem Statement:
 
 The process of booking tickets, given the increase in viewership of movies and the boom in the entertainment industry, has become quite lengthy and tedious. In the traditional setting, the viewer has to undergo long waiting times in queues coupled with an uncertainty in the availability of tickets. In addition to that, the viewer does not have complete
-awareness of the various privileges or functionalities that are available such as knowledge of theaters with high ratings, the proximity of theaters based on location. These privileges impact the experience of a user.
+awareness of the various privileges or functionalities that are available such as knowledge of theaters with high ratings, the proximity of theaters based on location. These privileges impact the experience of a user. Also, once the tickets were booked there is no current system to check whether the booked tickets are authentic or not. In the current scenario, the vendors have to request different theatres to distribute the movies which is a slow and cumbersome process. Adding, existing systems do not offer a concise view of the movie details like the plot, cast and genre to the user in one tap.
 
 ## Proposed Solution:
 
-The system being implemented presents the user with ample information regarding movies, which lets the user make a more informed decision regarding booking of tickets. It cuts down on time expended by the user on the booking process and eliminates uncertainty in availability of seats for movies shows. This ensures an overall smoother process for the viewer when it comes to booking. 
+The system being implemented presents the user with ample information regarding movies, which lets the user make a more informed decision regarding booking of tickets. It cuts down on time expended by the user on the booking process and eliminates uncertainty in availability of seats for movies shows. This ensures an overall smoother process for the viewer when it comes to booking. Also, an usher validates the tickets booked by the users with the booking ID generated and thereby authenticates the booking. The system provides vendor an option to add shows of various movies in theatres in a single click with the necessary details like the venue, date, time and price added. Also, a guest user can browse through various movies and view the movie details like the plot, cast, and genre in one tap without registering to the application.
 
 ## Domain Objects:
 
