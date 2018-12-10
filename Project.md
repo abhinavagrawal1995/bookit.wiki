@@ -1,6 +1,6 @@
 ### Book IT
 
-Book It is a ticket booking application in the domain of movies that connects users with the movies showing in theatres. Users can browse the movies being anonymous and then if desired, can register as a user to book tickets for their favorite shows. Once the booking gets completed, a booking id is generated. An usher verifies the booking id in making decisions whether to make or accept a booking. Discover uses OMDB API to get the movie details.
+Book It is a ticket booking application in the domain of movies that connects users with the movies showing in theatres. Admin has the privilege to add, edit or remove users. Vendor adds shows to movies added by admin. Users can browse the movies being anonymous and then if desired, can register as a user to book tickets for their favorite shows. Once the booking gets completed, a booking id is generated. An usher verifies the booking id in making decisions whether to accept or not the user. Discover uses OMDB API to get the movie details.
 
 ## Problem Statement:
 
