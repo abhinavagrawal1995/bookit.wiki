@@ -29,6 +29,8 @@ The system being implemented presents the user with ample information regarding 
 
 ● Usher: A user who validates or verifies the tickets booked by the user.
 
+● Guest: A user who does not require a login and can browse through the movies in the application.
+
 ## API
 
 ### OMDb
