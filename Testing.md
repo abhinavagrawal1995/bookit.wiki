@@ -1,4 +1,4 @@
-			 <h1>BOOK IT – TESTING</h1>
+			 <h1>BOOK IT – TESTING
 
 ## 1. User Related to Another User
 # Admin to all users 
