@@ -1,46 +1,46 @@
 			BOOK IT – TESTING
 
 ### 1. User Related to Another User
-##Admin to all users 
+## Admin to all users 
 Admin has the privilege to add, update or delete admins, users, vendors and ushers in the application. 
-#Create a user
+# Create a user
 •	Login to the application with admin credentials (admin/admin).
 •	Click on Manage Users tab.
 •	Click on the Add button on the bottom left of the list of users table.
 •	Fill in the details for the new user, update the role as ‘user’, ’vendor’, ’usher’ or ‘admin’ and click on Save button.
-#Update/Delete any User
+# Update/Delete any User
 •	After logging in the admin panel, click on Manage Users tab
 •	From the list of users displayed, click on the any user detail you would like to update
 •	The current details for that city will be filled in the form displayed. Update the details as desired and click save to update. Click on delete button to remove the user.
 
 ### 2. User searches for a list of Domain objects 
-##Admin search Movies 
+## Admin search Movies 
 Admin can search movies with OMDB ID. 
-#Search a movie
+# Search a movie
 •	Login to the application with admin credentials (admin/admin).
 •	Click on Add Movies tab.
 •	Fill in the OMDB ID for the movie to be search and click on Search button.
 •	The movie details will be displayed.
 
 ### 3. User Views Details of a Movie Listed
-##Browse Movies
+## Browse Movies
 All users has the privilege to browse movies added in the application. These movies are added by the admin.
-#Browse Movie
+# Browse Movie
 •	Login to the application with respective credentials.
 •	Click on Browse Movies tab.
 •	Click on the any movie from the list of movies displayed.
 •	More details of the particular movie will be displayed.
 ### 4. User Views all Related Domain Objects 
-##Vendor
+## Vendor
 A vendor has the privilege to see all shows added by him.
-#My Shows
+# My Shows
 •	Login to the application with respective credentials.
 •	Click on My Shows tab.
 •	List of all shows by the vendor will be displayed.
 •	More details of the particular movie will be displayed on click of the show.
-##User
+## User
 A user can see all booking created by him.
-#Bookings
+# Bookings
 •	Login to the application with respective credentials.
 •	Click on Bookings tab.
 •	List of all bookings created by the user will be displayed.
@@ -48,23 +48,23 @@ A user can see all booking created by him.
 ### 5. User Views Other Related Users
 ## Admin
 A admin has the privilege to see all users added by him.
-#List of Users
+# List of Users
 •	After logging in the admin panel, click on Manage Users tab. 
 •	All users are listed here.
 ### 6. User Related To a Domain Object
-##Admin Adds a Movie
+## Admin Adds a Movie
 Admin has the privilege to add or remove movies in the application. The admin provides the necessary omdb ID of the movie for this.
 # Add a movie
 •	After logging in the admin panel. Click on Add Movie tab
 •	Fill in the OMDB ID for the new movie to be added and click on Search button.
 •	The movie details will be displayed.
 •	Click on the Add This Movie button.
-#Remove a movie
+# Remove a movie
 •	After logging in the admin panel. Click on Add Movie tab
 •	Fill in the OMDB ID for the new movie to be added and click on Search button.
 •	The movie details will be displayed.
 •	Click on the Remove This Movie button.
-##Vendor Adds a Show
+## Vendor Adds a Show
 Vendor has the privilege to add shows of movies in the application. The added shows can be viewed in My Shows tab.
 # Add a show
 •	After logging in the vendor panel. Click on My Shows tab
