@@ -1,7 +1,7 @@
-			BOOK IT – TESTING
+			## BOOK IT – TESTING
 
-### 1. User Related to Another User
-## Admin to all users 
+## 1. User Related to Another User
+# Admin to all users 
 Admin has the privilege to add, update or delete admins, users, vendors and ushers in the application. 
 # Create a user
 •	Login to the application with admin credentials (admin/admin).
