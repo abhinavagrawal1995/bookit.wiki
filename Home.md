@@ -1,1 +1,8 @@
-Welcome to the cs5200-final-project wiki!
+# BookIt
+
+### A Movie-Management system.
+
+
+Website- [http://abhinavagrawal.in/bookit/](http://abhinavagrawal.in/bookit/)
+Server Code- [https://github.com/abhinavagrawal1995/bookit-server](https://github.com/abhinavagrawal1995/bookit-server)
+Server URL - [https://cs5200-bookit-server.herokuapp.com](https://cs5200-bookit-server.herokuapp.com)
